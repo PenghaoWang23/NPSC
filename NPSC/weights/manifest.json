@@ -1,0 +1,10 @@
+{
+  "file": "npsc.pt",
+  "sha256": "c422896280fe98933baf409a911078ffba3fe0f5ee478c5a522d051df9c60d60",
+  "bytes": 7289272,
+  "source_checkpoint": "checkpoint_full.pt",
+  "epoch": 35,
+  "monitor_name": "fast_val_loss",
+  "monitor_value": 0.06583673367276788,
+  "stored_watermark_scheme": "seed_chunk_position_salt_v1"
+}

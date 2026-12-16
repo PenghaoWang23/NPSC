@@ -1,0 +1,41 @@
+{
+  "ldpc_cfg": {
+    "k_payload": 64,
+    "parity_bits": 32,
+    "seed": 7
+  },
+  "wm_cfg": {
+    "scheme": "seed_position_salt_fixed0_v1",
+    "global_seed": 12345,
+    "q": 7,
+    "r": 0,
+    "header_salt_len": 16,
+    "header_bits": 16,
+    "header_weight": 2.0,
+    "feedback_strength": 4096.0
+  },
+  "ch_cfg": {
+    "p_ins": 0.01,
+    "p_del": 0.01,
+    "p_sub": 0.01,
+    "max_drift": 8
+  },
+  "fusion_cfg": {
+    "use_simple_fused_backend": true,
+    "posterior_fusion": "mean",
+    "fusion_temperature": 2.0,
+    "fusion_agreement_strength": 1.0,
+    "fusion_global_strength": 0.5,
+    "fusion_top_k": null
+  },
+  "model_cfg": {
+    "d_model": 128,
+    "num_layers": 4,
+    "num_heads": 4,
+    "ff_mult": 4,
+    "conv_kernel": 15,
+    "dropout": 0.1,
+    "max_read_len": 160,
+    "num_copies": 8
+  }
+}

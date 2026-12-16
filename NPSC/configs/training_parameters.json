@@ -1,0 +1,78 @@
+{
+  "training_objective": "base_only",
+  "ldpc_cfg": {
+    "k_payload": 64,
+    "parity_bits": 32,
+    "seed": 7
+  },
+  "wm_cfg": {
+    "scheme": "seed_chunk_position_salt_v1",
+    "global_seed": 12345,
+    "q": 7,
+    "r": 0,
+    "header_salt_len": 16,
+    "header_bits": 16,
+    "header_weight": 2.0,
+    "feedback_strength": 4096.0
+  },
+  "ch_cfg": {
+    "p_ins": 0.01,
+    "p_del": 0.01,
+    "p_sub": 0.01,
+    "max_drift": 8
+  },
+  "fusion_cfg": {
+    "use_simple_fused_backend": true,
+    "posterior_fusion": "mean",
+    "fusion_temperature": 2.0,
+    "fusion_agreement_strength": 1.0,
+    "fusion_global_strength": 0.5,
+    "fusion_top_k": null
+  },
+  "model_cfg": {
+    "d_model": 128,
+    "num_layers": 4,
+    "num_heads": 4,
+    "ff_mult": 4,
+    "conv_kernel": 15,
+    "dropout": 0.1,
+    "max_read_len": 160,
+    "num_copies": 8
+  },
+  "train_cfg": {
+    "batch_size": 32,
+    "lr": 0.001,
+    "epochs": 50,
+    "num_samples": 10000,
+    "val_samples": 2000,
+    "num_copies": 8,
+    "train_seed": 0,
+    "val_seed": 1,
+    "device": "cuda",
+    "log_every": 50,
+    "num_workers": 4,
+    "eval_num_workers": 2,
+    "pin_memory": true,
+    "fast_val_samples": 512,
+    "full_eval_every": 5,
+    "full_eval_val_samples": 2000,
+    "save": "checkpoint_full.pt",
+    "log_dir": "runs/default"
+  },
+  "optimizer_defaults_from_source": {
+    "name": "AdamW",
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "gradient_clip": 1.0,
+    "lr_schedule": null
+  },
+  "checkpoint_selection": {
+    "epoch": 35,
+    "monitor_name": "fast_val_loss",
+    "monitor_value": 0.06583673367276788
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "source": "project root core modules",
+  "notes": [
+    "Inference and evaluation release with the unchanged Experiment 1 model.",
+    "No retraining entry point is distributed.",
+    "Public documentation describes the shared positional watermark.",
+    "Stored training metadata is archived separately from inference settings."
+  ],
+  "files": [
+    {
+      "file": "config.py",
+      "original_sha256": "53f832642478b1673588f343c663a04dc5a59d6333182c67b17a540fea31c70e",
+      "release_sha256": "6cf4afe3d851f67ca48d1fc16fb22ebb50f67164570ea6aadbcbf391c7cdcfa0",
+      "identical_to_original": false
+    },
+    {
+      "file": "channel.py",
+      "original_sha256": "14d283b043616bd4a1577b98a1dfea8b7221204e26e17fe5519a0634bb4a10dd",
+      "release_sha256": "14d283b043616bd4a1577b98a1dfea8b7221204e26e17fe5519a0634bb4a10dd",
+      "identical_to_original": true
+    },
+    {
+      "file": "dataset.py",
+      "original_sha256": "4430861827313cf5602ff5e612d29df408459ceb4a219c1eceffaff5fb0962ac",
+      "release_sha256": "21fc85e1e0a20a99f65c5ff707cd6c8ad3b6e5d385b11988eab98a7e8d64d7e8",
+      "identical_to_original": false
+    },
+    {
+      "file": "watermark_code.py",
+      "original_sha256": "fee4a0f99d9843c78fd912a2d408fd6f6f1663c09778ac4bd6c87550dd21ac40",
+      "release_sha256": "060a21cca8ec44e0bf48938d0584f309054aa63b956791dfa74491da9783e381",
+      "identical_to_original": false
+    },
+    {
+      "file": "ldpc.py",
+      "original_sha256": "8a2ff08273799432725d3dc8058e38f3fb70f8ad91a29bf81930511b5bb6090c",
+      "release_sha256": "8a2ff08273799432725d3dc8058e38f3fb70f8ad91a29bf81930511b5bb6090c",
+      "identical_to_original": true
+    },
+    {
+      "file": "model.py",
+      "original_sha256": "57cf5c03a0933d75030109a8c589f6cc5ccda9ebb69aba3855649c650aa6d75e",
+      "release_sha256": "57cf5c03a0933d75030109a8c589f6cc5ccda9ebb69aba3855649c650aa6d75e",
+      "identical_to_original": true
+    },
+    {
+      "file": "decode.py",
+      "original_sha256": "a3fa09f06d444529b020dcd19ea9dd8d9dc04fe294de2a21467a9cf67b083031",
+      "release_sha256": "aadcbc06f7a348ac537ce18a52140470395d562f1266882c936d1d760ca46d9c",
+      "identical_to_original": false
+    },
+    {
+      "file": "checkpoint_utils.py",
+      "original_sha256": "e285f54a78493bf78b3591e956c5e39320d6e595ea7566ba988cab403040e39a",
+      "release_sha256": "28a1b1f7debc4f79d3bad13f656e7da71d24d147a6423caaa6699fd57e783ade",
+      "identical_to_original": false
+    }
+  ],
+  "watermark_scheme": "seed_position_salt_fixed0_v1",
+  "release_type": "pretrained_inference_and_evaluation"
+}
